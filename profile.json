@@ -1,0 +1,11 @@
+{
+  "name": "chinni",
+  "day": 10,
+  "skills": [
+    "python",
+    "sql",
+    "git"
+  ],
+  "job_ready": false,
+  "mentor": null
+}
